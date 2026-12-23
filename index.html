@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini-Dora Army Gadget</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Mini-Dora Army Gadget</h1>
+    <p class="subtitle">Test input validation, clean wrapping, and instant feedback.</p>
+
+    <form id="gadget-form" novalidate>
+      <label for="user-input">Enter your text</label>
+      <textarea
+        id="user-input"
+        rows="4"
+        placeholder="Type a message or test very long text here..."
+      ></textarea>
+      <button type="submit">Run Gadget</button>
+    </form>
+
+    <p id="error-msg" class="error" hidden></p>
+
+    <section id="result-box" class="result" hidden>
+      <h2>Processed Output</h2>
+      <p id="result-text"></p>
+      <span id="char-count" class="meta"></span>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
